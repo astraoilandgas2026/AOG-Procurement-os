@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:33:53.389Z",
+  "generatedAt": "2026-11-30T19:44:58.428Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -92,11 +92,11 @@
     {
       "id": "oleins",
       "name": "Oleína de palma RBD · paridad indicativa FOB Brasil",
-      "price": 1100,
-      "usdPerMt": 1100,
+      "price": 1080,
+      "usdPerMt": 1080,
       "unit": "USD/MT",
       "decimals": 0,
-      "marketTime": 1794398400,
+      "marketTime": 1796040000,
       "source": "MBLion Oleo FOB Malaysian Port + diferencial logístico supuesto",
       "sourceUrl": "https://www.mblionoleo.com/",
       "symbol": "RBD Palm Olein",
