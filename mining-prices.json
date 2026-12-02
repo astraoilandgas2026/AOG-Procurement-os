@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:07:12.932Z",
+  "generatedAt": "2026-12-02T06:55:22.865Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -39,13 +39,13 @@
     {
       "id": "copper-concentrate",
       "name": "Concentrado de cobre (30% Cu)",
-      "price": 3713.686806506325,
+      "price": 3735.5125704626394,
       "unit": "USD/MT",
       "decimals": 0,
       "usdPerMt": null,
-      "changePct": 5.297702766057215,
+      "changePct": 5.926481620405094,
       "relativePct": null,
-      "marketTime": 1796115423,
+      "marketTime": 1796193913,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/HG=F/",
       "basis": "Futuro COMEX Copper convertido de USD/lb a USD/tonelada métrica de concentrado teórico al 30% Cu: precio del cobre × 2,204.6226 lb/MT × 30%.",
@@ -58,13 +58,13 @@
     {
       "id": "aluminium",
       "name": "Aluminium (benchmark aluminio)",
-      "price": 2790.75,
+      "price": 2837.5,
       "unit": "USD/MT",
       "decimals": 0,
       "usdPerMt": null,
-      "changePct": -1.1336462669382694,
+      "changePct": 0.5225400761668586,
       "relativePct": null,
-      "marketTime": 1796114953,
+      "marketTime": 1796188771,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/ALI=F/",
       "basis": "Futuro de aluminio USD/MT si el símbolo está disponible; verificar contrato y mercado de referencia.",
