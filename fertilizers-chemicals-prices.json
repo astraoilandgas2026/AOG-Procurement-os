@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:45:19.685Z",
+  "generatedAt": "2026-12-05T03:52:59.450Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -142,11 +142,11 @@
     {
       "id": "chem-petrochemical-feedstock",
       "name": "Feedstock petroquímico · Brent proxy",
-      "price": 91.44,
+      "price": 91.63,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": -4.411457244407275,
+      "changePct": -4.212837131507423,
       "relativePct": null,
       "marketTime": 1796421570,
       "source": "Yahoo Finance",

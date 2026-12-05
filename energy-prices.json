@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T22:45:17.257Z",
+  "generatedAt": "2026-12-05T03:52:57.634Z",
   "delayMinutes": 15,
   "instruments": [
     {
       "id": "crude-oil",
       "name": "Petróleo crudo · Brent proxy (no FOB Brasil)",
-      "price": 91.44,
+      "price": 91.63,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": -4.411457244407275,
+      "changePct": -4.212837131507423,
       "relativePct": null,
       "marketTime": 1796421570,
       "source": "ICE Brent futures · proxy global",
@@ -24,11 +24,11 @@
     {
       "id": "en590-distillates",
       "name": "Diésel S10 / EN590 · proxy ULSD",
-      "price": 1084.1471999999999,
+      "price": 1085.402,
       "unit": "USD/MT",
       "decimals": 0,
       "usdPerMt": null,
-      "changePct": -5.205990454769871,
+      "changePct": -5.09627516594436,
       "relativePct": null,
       "marketTime": 1796421595,
       "source": "NYMEX ULSD futures · proxy",
