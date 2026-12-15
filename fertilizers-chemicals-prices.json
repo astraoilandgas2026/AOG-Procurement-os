@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:45:20.500Z",
+  "generatedAt": "2026-12-15T10:35:30.692Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -142,13 +142,13 @@
     {
       "id": "chem-petrochemical-feedstock",
       "name": "Feedstock petroquímico · Brent proxy",
-      "price": 85.65,
+      "price": 82.24,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": -4.515050167224077,
+      "changePct": -8.804612996229775,
       "relativePct": null,
-      "marketTime": 1797251637,
+      "marketTime": 1797330266,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ=F/",
       "basis": "Futuro ICE Brent USD/bbl; proxy de coste de materia prima, no precio de producto petroquímico terminado.",
