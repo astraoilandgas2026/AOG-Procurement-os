@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:08:29.078Z",
+  "generatedAt": "2026-12-21T04:16:35.529Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -142,13 +142,13 @@
     {
       "id": "chem-petrochemical-feedstock",
       "name": "Feedstock petroquímico · Brent proxy",
-      "price": 88.23,
+      "price": 88.24,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": 4.069355980184009,
+      "changePct": 6.095948058194052,
       "relativePct": null,
-      "marketTime": 1797631170,
+      "marketTime": 1797825723,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ=F/",
       "basis": "Futuro ICE Brent USD/bbl; proxy de coste de materia prima, no precio de producto petroquímico terminado.",
@@ -170,10 +170,11 @@
       "marketTime": 1791547200,
       "source": "Evaluación pública basada en Platts · 9 Oct 2026",
       "sourceUrl": "https://chempricehub.com/news/detail-market-trends-of-pure-benzene-in-asia-b7594.html",
-      "basis": "US$1.247/MT FOB Corea, 9 Oct 2026.",
+      "basis": "Evaluación publicada FOB Corea: US$1.247/MT el 9 Oct 2026.",
       "note": "Referencia regional asiática, no Brasil/Argentina.",
-      "stale": true,
-      "status": "Comparador externo · 9 Oct 2026"
+      "stale": false,
+      "status": "Platts · 09 Oct 2026",
+      "currency": "USD"
     },
     {
       "id": "chem-fatty-acids",
@@ -184,13 +185,14 @@
       "usdPerMt": null,
       "changePct": null,
       "relativePct": null,
-      "marketTime": 1791201600,
+      "marketTime": null,
       "source": "MBLion Oleo Malaysia",
       "sourceUrl": "https://www.mblionoleo.com/",
-      "basis": "US$1.280/MT, referencia indicativa FOB Malasia de 5 Oct 2026.",
-      "note": "Referencia externa; confirmar vigencia antes de negociar.",
-      "stale": true,
-      "status": "Comparador externo · 5 Oct 2026"
+      "basis": "Precio indicativo FOB Malasia para ácido oleico 75% mínimo.",
+      "note": "Benchmark externo; no confundir con ácido graso de palma FOB Brasil.",
+      "stale": false,
+      "status": "Referencia indicativa",
+      "currency": "USD"
     }
   ]
 }
