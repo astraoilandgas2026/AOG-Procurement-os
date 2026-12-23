@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:17:36.731Z",
+  "generatedAt": "2026-12-23T02:44:39.832Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -124,7 +124,7 @@
     {
       "id": "chem-methanol",
       "name": "Metanol · contrato Methanex",
-      "price": 1517,
+      "price": 1600,
       "unit": "USD/MT",
       "decimals": 0,
       "usdPerMt": null,
@@ -142,13 +142,13 @@
     {
       "id": "chem-petrochemical-feedstock",
       "name": "Feedstock petroquímico · Brent proxy",
-      "price": 91.52,
+      "price": 90.76,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": 2.0745036805710453,
+      "changePct": 1.2268570153914886,
       "relativePct": null,
-      "marketTime": 1797976763,
+      "marketTime": 1797993244,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ=F/",
       "basis": "Futuro ICE Brent USD/bbl; proxy de coste de materia prima, no precio de producto petroquímico terminado.",
