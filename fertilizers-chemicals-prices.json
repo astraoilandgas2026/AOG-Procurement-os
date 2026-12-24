@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:56:19.570Z",
+  "generatedAt": "2026-12-24T08:27:27.360Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -142,13 +142,13 @@
     {
       "id": "chem-petrochemical-feedstock",
       "name": "Feedstock petroquímico · Brent proxy",
-      "price": 88.47,
+      "price": 87.77,
       "unit": "USD/bbl",
       "decimals": 2,
       "usdPerMt": null,
-      "changePct": -1.721839591201952,
+      "changePct": -2.4994445678738058,
       "relativePct": null,
-      "marketTime": 1798076687,
+      "marketTime": 1798100235,
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/BZ=F/",
       "basis": "Futuro ICE Brent USD/bbl; proxy de coste de materia prima, no precio de producto petroquímico terminado.",
@@ -170,11 +170,10 @@
       "marketTime": 1791547200,
       "source": "Evaluación pública basada en Platts · 9 Oct 2026",
       "sourceUrl": "https://chempricehub.com/news/detail-market-trends-of-pure-benzene-in-asia-b7594.html",
-      "basis": "Evaluación publicada FOB Corea: US$1.247/MT el 9 Oct 2026.",
+      "basis": "US$1.247/MT FOB Corea, 9 Oct 2026.",
       "note": "Referencia regional asiática, no Brasil/Argentina.",
-      "stale": false,
-      "status": "Platts · 09 Oct 2026",
-      "currency": "USD"
+      "stale": true,
+      "status": "Comparador externo · 9 Oct 2026"
     },
     {
       "id": "chem-fatty-acids",
@@ -185,14 +184,13 @@
       "usdPerMt": null,
       "changePct": null,
       "relativePct": null,
-      "marketTime": null,
+      "marketTime": 1791201600,
       "source": "MBLion Oleo Malaysia",
       "sourceUrl": "https://www.mblionoleo.com/",
-      "basis": "Precio indicativo FOB Malasia para ácido oleico 75% mínimo.",
-      "note": "Benchmark externo; no confundir con ácido graso de palma FOB Brasil.",
-      "stale": false,
-      "status": "Referencia indicativa",
-      "currency": "USD"
+      "basis": "US$1.280/MT, referencia indicativa FOB Malasia de 5 Oct 2026.",
+      "note": "Referencia externa; confirmar vigencia antes de negociar.",
+      "stale": true,
+      "status": "Comparador externo · 5 Oct 2026"
     }
   ]
 }
