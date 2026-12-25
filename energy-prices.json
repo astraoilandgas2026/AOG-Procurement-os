@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:03:35.905Z",
+  "generatedAt": "2026-12-25T01:19:53.946Z",
   "delayMinutes": 15,
   "instruments": [
     {
@@ -67,7 +67,7 @@
       "usdPerMt": null,
       "changePct": null,
       "relativePct": null,
-      "marketTime": 1798113600,
+      "marketTime": 1798200000,
       "source": "Trading Economics · JKM LNG spot",
       "sourceUrl": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
       "basis": "JKM USD/MMBtu × 52 MMBtu/MT; equivalencia energética aproximada de GNL.",
